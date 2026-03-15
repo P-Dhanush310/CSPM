@@ -1,0 +1,7 @@
+{
+  "public_s3_buckets": ["public-bucket"],
+  "insecure_iam_roles": ["admin-role"],
+  "open_security_groups": [
+    { "GroupId": "sg-123456", "Port": 22, "CIDR": "0.0.0.0/0" }
+  ]
+}
